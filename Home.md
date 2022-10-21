@@ -1,4 +1,6 @@
-Welcome to the calendars wiki!
+This Calendar is maintained by B J Braams for the [Quantum Dynamics Network](https://qdn.cnrs.fr/). The calendar lists meetings that may be of interest to researchers in electron, nuclear and non-adiabatic quantum dynamics including methods development and applications in physics, chemistry, materials and biological science. The list includes major international conferences, but also meetings of specific projects for which attendance may be restricted. In all cases, please check the meeting web page for more authoritative information. If no web page is given then the information is preliminary and it is recorded here just as a reminder.
+
+Below the main calendar may be found a list of links to other meeting calendars, links to archives of selected serial meetings and a calendar of recent past meetings.
 
 # Highlights
 
