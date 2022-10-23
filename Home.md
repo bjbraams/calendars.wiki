@@ -2,7 +2,7 @@ This Calendar is maintained by B J Braams for the [Quantum Dynamics Network](htt
 
 Below the main calendar may be found a list of links to other meeting calendars, links to archives of selected serial meetings and a calendar of recent past meetings.
 
-# Highlights
+## Highlights
 
 Upcoming meetings that are closest to the interests of the Quantum Dynamics Network.
 
@@ -10,6 +10,6 @@ Upcoming meetings that are closest to the interests of the Quantum Dynamics Netw
 **Summer 2024: [8th High Dimensional Quantum Dynamics Workshop (HDQD 2024)](), Salamanca, Spain.**<br>
 **22-27 Jun 2025: [13th Triennial Congress of the World Association of Theoretical and Computational Chemists (WATOC 2025)](https://www.watoc2025.no/), Oslo, Norway.**<br>
 
-#  Latest Additions to the Calendar
+##  Latest Additions to the Calendar
 
 Newly added information is shown here for about three months in reverse order of time of addition.
